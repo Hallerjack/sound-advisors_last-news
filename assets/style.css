@@ -1,0 +1,36 @@
+/* --- AJUSTES GENERALES --- */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto';
+}
+
+/* --- AJUSTES GENERALES --- */
+
+#main-lastnews-container {
+    display: flex;
+    flex-direction: column;
+}
+
+#title-lastnews {
+    display: flex;
+}
+
+#lastnews-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+}
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://www.soundadvisors.cl/wp-content/uploads/2025/08/JBLStage240B.webp);
+    height: 350px;
+    width: auto;
+}
